@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data & local databases
+data/
+qdrant_data/
+*.db
+*.sqlite3
+*.mp4
+*.avi
+*.pt
+.env
